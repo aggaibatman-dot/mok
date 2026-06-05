@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOK – Makkal Otrumai Katchi | Voice of the People, Power to Change</title>
+  <meta name="description" content="MOK – Makkal Otrumai Katchi is a people's political movement focused on unity, education, women safety, youth empowerment, agriculture, healthcare, and transparency. Join the movement today." />
+  <meta name="keywords" content="MOK, Makkal Otrumai Katchi, political party, India, Tamil Nadu, Kerala, youth empowerment, education, healthcare" />
+  <meta property="og:title" content="MOK – Makkal Otrumai Katchi" />
+  <meta property="og:description" content="A Movement is Born. A Voice is Awakened. A Nation Will Rise." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/x-icon" href="/assets/images/mok-flag.jpeg" />
+  <link rel="stylesheet" href="/css/index.css" />
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <svg class="loader-fist" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" stroke="#6B1024" stroke-width="3"/>
+        <path d="M50 78V48M50 48L42 38C40 35 41 31 44 30C47 29 50 31 51 34L54 40M50 48L56 36C57 33 60 31 63 32C66 33 67 36 66 39L62 48M50 48L44 36C42 33 39 31 36 32C33 33 32 36 34 39L38 48M62 48L65 42C66 39 69 38 72 39C75 40 76 44 74 47L66 62C62 70 56 74 50 78" stroke="#8B1A32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="loader-text">M O K</div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" stroke="#8B1A32" stroke-width="3" fill="rgba(107,16,36,0.15)"/>
+          <path d="M50 78V48M50 48L42 38C40 35 41 31 44 30C47 29 50 31 51 34L54 40M50 48L56 36C57 33 60 31 63 32C66 33 67 36 66 39L62 48M50 48L44 36C42 33 39 31 36 32C33 33 32 36 34 39L38 48M62 48L65 42C66 39 69 38 72 39C75 40 76 44 74 47L66 62C62 70 56 74 50 78" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="nav-logo-text">
+          MOK
+          <span>Makkal Otrumai Katchi</span>
+        </div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#leadership">Leaders</a>
+        <a href="#alliance">Alliance</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#news">News</a>
+        <a href="#join">Join</a>
+        <a href="login.html" class="nav-login-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          Login
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="#about" class="nav-mobile-link">About</a>
+    <a href="#leadership" class="nav-mobile-link">Leaders</a>
+    <a href="#alliance" class="nav-mobile-link">Alliance</a>
+    <a href="#manifesto" class="nav-mobile-link">Manifesto</a>
+    <a href="#news" class="nav-mobile-link">News</a>
+    <a href="#join" class="nav-mobile-link">Join</a>
+    <a href="login.html" class="nav-login-btn" style="margin-top: 12px;">Login</a>
+  </div>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="/assets/images/mok-flag.jpeg" alt="MOK Flag" id="heroBgImg" />
+    </div>
+    <div class="hero-overlay"></div>
+    <canvas class="hero-particles" id="heroParticles"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Voice of the People · Power to Change
+      </div>
+
+      <h1 class="hero-title">
+        A Movement is <span class="highlight">Born.</span><br/>
+        A Voice is <span class="highlight">Awakened.</span><br/>
+        A Nation Will <span class="highlight">Rise.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        MOK – Makkal Otrumai Katchi stands for the people, by the people.
+        We are building a future of unity, justice, and prosperity for every citizen.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#join" class="btn-primary">
+          <span>✊ Join MOK</span>
+        </a>
+        <a href="#manifesto" class="btn-secondary">
+          Explore Vision →
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">✦ Who We Are</div>
+        <h2 class="section-title">Makkal Otrumai <span class="accent">Katchi</span></h2>
+        <p class="section-desc">
+          MOK is a people's movement built on the pillars of unity, integrity, and progress.
+          We believe in empowering every citizen — from students to farmers, from women to youth.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Unity -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🤝</div>
+          <h3>Unity of the People</h3>
+          <p>Bringing together every community, caste, and creed under one banner of progress and solidarity.</p>
+        </div>
+        <!-- Education -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">📚</div>
+          <h3>Education for All</h3>
+          <p>Free, quality education from primary school to higher studies. Knowledge is the foundation of a nation.</p>
+        </div>
+        <!-- Women Safety -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🛡️</div>
+          <h3>Women Safety</h3>
+          <p>Zero tolerance for crimes against women. Strong laws, fast courts, and a culture of respect and equality.</p>
+        </div>
+        <!-- Youth Empowerment -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🚀</div>
+          <h3>Youth Empowerment</h3>
+          <p>Creating pathways for jobs, startups, and skill development. The youth are not the future — they are the now.</p>
+        </div>
+        <!-- Agriculture -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🌾</div>
+          <h3>Agriculture Support</h3>
+          <p>Fair prices, modern tools, crop insurance, and dignified living for every farmer across the nation.</p>
+        </div>
+        <!-- Healthcare -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🏥</div>
+          <h3>Healthcare</h3>
+          <p>Affordable, accessible healthcare for every family. Health is a right, not a privilege.</p>
+        </div>
+        <!-- Transparency -->
+        <div class="about-card reveal">
+          <div class="about-card-icon">🔍</div>
+          <h3>Transparency</h3>
+          <p>Digital governance, open budgets, and zero corruption. The people deserve to know where every rupee goes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEADERSHIP SECTION ============ -->
+  <section class="leadership" id="leadership">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">★ Our Leaders</div>
+        <h2 class="section-title">The <span class="accent">Faces</span> of Change</h2>
+        <p class="section-desc">
+          Young, fearless, and committed. Our leaders are not politicians — they are people like you,
+          fighting for a better tomorrow.
+        </p>
+      </div>
+
+      <div class="leaders-grid">
+        <!-- Founder / TN CM Candidate -->
+        <div class="leader-card reveal">
+          <div class="leader-image-wrap">
+            <img src="/assets/images/mok-founder.jpeg" alt="MOK Founder – Tamil Nadu CM Candidate" />
+            <div class="leader-image-overlay"></div>
+          </div>
+          <div class="leader-info">
+            <span class="leader-position">Founder & TN CM Candidate</span>
+            <h3 class="leader-name">The Founder</h3>
+            <p class="leader-quote">"This is not my party. This is the people's party. Every voice matters, every dream counts."</p>
+          </div>
+        </div>
+
+        <!-- Kerala CM Candidate -->
+        <div class="leader-card reveal">
+          <div class="leader-image-wrap">
+            <img src="/assets/images/mok-kerala-minister.jpeg" alt="MOK Kerala CM Candidate" />
+            <div class="leader-image-overlay"></div>
+          </div>
+          <div class="leader-info">
+            <span class="leader-position">Kerala CM Candidate</span>
+            <h3 class="leader-name">Kerala's New Voice</h3>
+            <p class="leader-quote">"People before politics. Justice for all. Development for everyone."</p>
+          </div>
+        </div>
+
+        <!-- Health Minister -->
+        <div class="leader-card reveal">
+          <div class="leader-image-wrap">
+            <img src="/assets/images/mok-health-minister.jpeg" alt="MOK Health Minister" />
+            <div class="leader-image-overlay"></div>
+          </div>
+          <div class="leader-info">
+            <span class="leader-position">Health Minister</span>
+            <h3 class="leader-name">The Health Champion</h3>
+            <p class="leader-quote">"Health is a right, not a privilege. We care. We act. We deliver."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ALLIANCE SECTION ============ -->
+  <section class="alliance" id="alliance">
+    <div class="alliance-bg">
+      <img src="/assets/images/mok-cjp-alliance.jpeg" alt="MOK × CJP Alliance" />
+    </div>
+    <div class="alliance-overlay"></div>
+    <div class="alliance-glow"></div>
+
+    <div class="alliance-content container">
+      <div class="reveal">
+        <div class="alliance-badge">🤝 New Alliance</div>
+        <h2 class="alliance-title">
+          Together for the<br/><span class="gold">Voice of the People</span>
+        </h2>
+        <p class="alliance-desc">
+          MOK joins hands with CJP to build a stronger, fairer, people's India.
+          Different symbols. Same vision. One movement.
+        </p>
+
+        <div class="alliance-logos">
+          <div class="alliance-party">
+            <div class="alliance-party-icon">✊</div>
+            <span>MOK</span>
+          </div>
+          <div class="alliance-handshake">🤝</div>
+          <div class="alliance-party">
+            <div class="alliance-party-icon">CJP</div>
+            <span>CJP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MANIFESTO SECTION ============ -->
+  <section class="manifesto" id="manifesto">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">📜 Our Manifesto</div>
+        <h2 class="section-title">Our <span class="accent">Promise</span> to the People</h2>
+        <p class="section-desc">
+          Eight pillars for a new India. These are not just promises — they are our commitment.
+        </p>
+      </div>
+
+      <div class="manifesto-grid">
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">01</div>
+          <div class="manifesto-icon">🎓</div>
+          <h3>Free & Quality Education</h3>
+          <p>World-class education from kindergarten to college, accessible to every child regardless of economic background.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">02</div>
+          <div class="manifesto-icon">🛡️</div>
+          <h3>Women Protection</h3>
+          <p>Stringent laws, fast-track courts, women helplines, and safe public spaces. Zero tolerance for violence.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">03</div>
+          <div class="manifesto-icon">💻</div>
+          <h3>Digital Transparency</h3>
+          <p>Every government transaction visible to the public. Open data portals and digital-first governance.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">04</div>
+          <div class="manifesto-icon">🏥</div>
+          <h3>Healthcare for All</h3>
+          <p>Free diagnostics, affordable treatment, and a robust public health system reaching every village.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">05</div>
+          <div class="manifesto-icon">🌾</div>
+          <h3>Farmers Welfare</h3>
+          <p>Minimum support prices, crop insurance, modern irrigation, and direct-to-market access for every farmer.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">06</div>
+          <div class="manifesto-icon">💼</div>
+          <h3>Youth Jobs & Startups</h3>
+          <p>One million new jobs, startup incubators, skill training centers, and entrepreneurship grants for youth.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">07</div>
+          <div class="manifesto-icon">⚖️</div>
+          <h3>Anti-Corruption</h3>
+          <p>Independent anti-corruption body, whistleblower protection, and swift action against corrupt officials.</p>
+        </div>
+
+        <div class="manifesto-card reveal">
+          <div class="manifesto-number">08</div>
+          <div class="manifesto-icon">🌍</div>
+          <h3>Environmental Protection</h3>
+          <p>Clean rivers, green energy, sustainable development, and a commitment to a carbon-neutral future.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS SECTION ============ -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">📰 Recent Activities</div>
+        <h2 class="section-title">MOK in <span class="accent">Action</span></h2>
+        <p class="section-desc">
+          From rallies to welfare programs — see how MOK is making a real difference in people's lives.
+        </p>
+      </div>
+
+      <div class="news-carousel-wrap">
+        <div class="news-carousel" id="newsCarousel">
+          <!-- Card 1 -->
+          <div class="news-card">
+            <div class="news-card-image">🎤</div>
+            <div class="news-card-body">
+              <div class="news-card-date">June 2026</div>
+              <h3>Grand Public Meeting in Chennai</h3>
+              <p>Thousands gathered at the Marina Beach rally to hear MOK's vision for Tamil Nadu's future. A movement of hope.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="news-card">
+            <div class="news-card-image">🤲</div>
+            <div class="news-card-body">
+              <div class="news-card-date">May 2026</div>
+              <h3>Social Welfare Distribution Drive</h3>
+              <p>MOK distributed essential supplies and medical kits to flood-affected families across Thanjavur district.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="news-card">
+            <div class="news-card-image">🎓</div>
+            <div class="news-card-body">
+              <div class="news-card-date">April 2026</div>
+              <h3>Student Scholarship Program</h3>
+              <p>500+ scholarships awarded to underprivileged students pursuing higher education in engineering and medicine.</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="news-card">
+            <div class="news-card-image">💉</div>
+            <div class="news-card-body">
+              <div class="news-card-date">March 2026</div>
+              <h3>Free Healthcare Camp</h3>
+              <p>A 3-day healthcare camp in rural Kerala provided free check-ups and medicines to over 2,000 people.</p>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="news-card">
+            <div class="news-card-image">🏋️</div>
+            <div class="news-card-body">
+              <div class="news-card-date">February 2026</div>
+              <h3>Youth Sports & Fitness Festival</h3>
+              <p>MOK organized a state-wide youth sports event promoting health, fitness, and community spirit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="news-carousel-nav">
+          <button class="news-nav-btn" id="newsNavPrev" aria-label="Previous news">←</button>
+          <button class="news-nav-btn" id="newsNavNext" aria-label="Next news">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOIN SECTION ============ -->
+  <section class="join" id="join">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">✊ Be Part of the Change</div>
+        <h2 class="section-title">Join the <span class="accent">Movement</span></h2>
+        <p class="section-desc">
+          Every revolution starts with a single step. Take yours today.
+          Become a member of MOK and help us build a better India.
+        </p>
+      </div>
+
+      <div class="join-wrapper">
+        <div class="join-form-card reveal">
+          <form id="joinForm" class="join-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="joinName">Full Name</label>
+                <input type="text" id="joinName" name="name" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="joinEmail">Email Address</label>
+                <input type="email" id="joinEmail" name="email" placeholder="your@email.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="joinPhone">Phone Number</label>
+                <input type="tel" id="joinPhone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+
+              <div class="form-group">
+                <label for="joinState">State</label>
+                <select id="joinState" name="state" required>
+                  <option value="" disabled selected>Select your state</option>
+                  <option>Tamil Nadu</option>
+                  <option>Kerala</option>
+                  <option>Karnataka</option>
+                  <option>Andhra Pradesh</option>
+                  <option>Telangana</option>
+                  <option>Maharashtra</option>
+                  <option>Delhi</option>
+                  <option>Uttar Pradesh</option>
+                  <option>West Bengal</option>
+                  <option>Gujarat</option>
+                  <option>Rajasthan</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="joinDistrict">District</label>
+                <input type="text" id="joinDistrict" name="district" placeholder="Enter your district" required />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="joinReason">Why do you want to join MOK?</label>
+                <textarea id="joinReason" name="reason" placeholder="Tell us what motivates you to be part of this movement..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="join-submit-btn" id="joinSubmitBtn">
+              <span>✊ Join the Movement</span>
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="certificate-container" id="certificateContainer">
+              <div class="certificate" id="certificate">
+                <div class="cert-border">
+                  <div class="cert-inner">
+                    <div class="cert-header">
+                      <svg class="cert-logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="46" stroke="#6B1024" stroke-width="3" fill="rgba(107,16,36,0.08)"/>
+                        <path d="M50 78V48M50 48L42 38C40 35 41 31 44 30C47 29 50 31 51 34L54 40M50 48L56 36C57 33 60 31 63 32C66 33 67 36 66 39L62 48M50 48L44 36C42 33 39 31 36 32C33 33 32 36 34 39L38 48M62 48L65 42C66 39 69 38 72 39C75 40 76 44 74 47L66 62C62 70 56 74 50 78" stroke="#6B1024" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      <div class="cert-party-name">MOK — Makkal Otrumai Katchi</div>
+                      <div class="cert-subtitle">Voice of the People · Power to Change</div>
+                    </div>
+
+                    <div class="cert-title">Certificate of Membership</div>
+                    <div class="cert-divider"></div>
+
+                    <div class="cert-body">
+                      <p class="cert-text">This is to certify that</p>
+                      <div class="cert-member-name" id="certName">—</div>
+                      <p class="cert-text">has been officially enrolled as a proud member of <strong>Makkal Otrumai Katchi (MOK)</strong></p>
+
+                      <div class="cert-details-grid">
+                        <div class="cert-detail">
+                          <span class="cert-detail-label">Member ID</span>
+                          <span class="cert-detail-value" id="certId">—</span>
+                        </div>
+                        <div class="cert-detail">
+                          <span class="cert-detail-label">Date of Joining</span>
+                          <span class="cert-detail-value" id="certDate">—</span>
+                        </div>
+                        <div class="cert-detail">
+                          <span class="cert-detail-label">State</span>
+                          <span class="cert-detail-value" id="certState">—</span>
+                        </div>
+                        <div class="cert-detail">
+                          <span class="cert-detail-label">District</span>
+                          <span class="cert-detail-value" id="certDistrict">—</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="cert-footer">
+                      <div class="cert-signature">
+                        <div class="cert-sig-name">Aggai</div>
+                        <div class="cert-sig-line"></div>
+                        <span>Party Founder & President</span>
+                      </div>
+                      <div class="cert-seal">✊</div>
+                      <div class="cert-signature">
+                        <div class="cert-sig-name">Asher</div>
+                        <div class="cert-sig-line"></div>
+                        <span>General Secretary</span>
+                      </div>
+                    </div>
+
+                    <div class="cert-bottom-text">People Before Politics</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cert-actions">
+              <button class="btn-primary" id="downloadCertBtn" type="button">
+                <span>⬇ Download Certificate</span>
+              </button>
+              <p class="cert-welcome-msg">Welcome to the movement! 🎉 Save your certificate and Member ID.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg class="footer-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="46" stroke="#8B1A32" stroke-width="3" fill="rgba(107,16,36,0.15)"/>
+              <path d="M50 78V48M50 48L42 38C40 35 41 31 44 30C47 29 50 31 51 34L54 40M50 48L56 36C57 33 60 31 63 32C66 33 67 36 66 39L62 48M50 48L44 36C42 33 39 31 36 32C33 33 32 36 34 39L38 48M62 48L65 42C66 39 69 38 72 39C75 40 76 44 74 47L66 62C62 70 56 74 50 78" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="footer-logo-text">MOK</div>
+          </div>
+          <p class="footer-tagline">
+            Makkal Otrumai Katchi — a political movement for the people, by the people.
+            Building a future of unity, justice, and prosperity.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter / X">✖️</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="YouTube">🎬</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About MOK</a>
+          <a href="#leadership">Our Leaders</a>
+          <a href="#manifesto">Manifesto</a>
+          <a href="#news">News & Activities</a>
+          <a href="#join">Join MOK</a>
+        </div>
+
+        <!-- Policies -->
+        <div class="footer-col">
+          <h4>Our Focus</h4>
+          <a href="#manifesto">Education</a>
+          <a href="#manifesto">Women Safety</a>
+          <a href="#manifesto">Healthcare</a>
+          <a href="#manifesto">Youth Jobs</a>
+          <a href="#manifesto">Anti-Corruption</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:contact@mokparty.in">contact@mokparty.in</a>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+          <a href="#">MOK Headquarters,<br/>Chennai, Tamil Nadu</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MOK – Makkal Otrumai Katchi. All rights reserved.</p>
+        <div class="motto">People Before Politics</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — MOK | Makkal Otrumai Katchi</title>
+  <meta name="description" content="Login to your MOK member account." />
+  <link rel="icon" type="image/x-icon" href="/assets/images/mok-flag.jpeg" />
+  <link rel="stylesheet" href="/css/index.css" />
+</head>
+<body>
+
+  <div class="login-page">
+    <div class="login-bg-glow"></div>
+
+    <div class="login-card">
+      <div class="login-card-header">
+        <svg class="login-logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" stroke="#8B1A32" stroke-width="3" fill="rgba(107,16,36,0.15)"/>
+          <path d="M50 78V48M50 48L42 38C40 35 41 31 44 30C47 29 50 31 51 34L54 40M50 48L56 36C57 33 60 31 63 32C66 33 67 36 66 39L62 48M50 48L44 36C42 33 39 31 36 32C33 33 32 36 34 39L38 48M62 48L65 42C66 39 69 38 72 39C75 40 76 44 74 47L66 62C62 70 56 74 50 78" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h2>Welcome Back</h2>
+        <p>Sign in to your MOK member portal</p>
+      </div>
+
+      <form class="login-form" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" />
+        </div>
+        <button type="submit" class="login-btn">Sign In</button>
+      </form>
+
+      <a href="index.html" class="login-back">← Back to Home</a>
+    </div>
+  </div>
+
+</body>
+</html>
